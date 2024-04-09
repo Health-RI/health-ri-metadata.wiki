@@ -1,0 +1,1 @@
+Define a concrete ETL pipeline (FAIR in a box) for ingesting (meta)data to FDP and Catalog
